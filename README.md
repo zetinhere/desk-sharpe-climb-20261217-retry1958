@@ -8,7 +8,9 @@ Entry for the sharpe-climb desk round of 17 December 2026: one `DESK.json`
 naming the campaign, beside this README and the MIT `LICENSE`. The entry
 carries no work; points come from changes to the campaign's shared trading
 strategy that its desk credits during the round, each checked on synthetic
-market paths generated for that submission alone.
+market paths generated for that submission alone. A credited change raises
+the strategy's Sharpe ratio over the current head by more than the margin,
+net of venue fees, slippage and price impact.
 
 ## Run it
 
